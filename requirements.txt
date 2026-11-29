@@ -11,3 +11,5 @@ scipy>=1.14
 matplotlib>=3.9
 rapidfuzz>=3.10
 greenlet>=3.1
+openpyxl>=3.1
+reportlab>=4.2
